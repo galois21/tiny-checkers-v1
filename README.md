@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/galois21/tiny-checkers-v1/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/galois21/tiny-checkers-v1/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-Deterministic English checkers engine in 2121 bytes of Python 3.13, using alpha-beta search and a fixed node budget. Built for the [make.fun checkers bounty](https://make.fun/bounty/tiny-checkers-01-run-20261201). Requires a running competition checkers environment at MAKEFUN_ENV_URL.
+Deterministic English checkers engine in 2149 bytes of Python 3.13, using alpha-beta search and a fixed node budget. Built for the [make.fun checkers bounty](https://make.fun/bounty/tiny-checkers-01-run-20261201). Requires a running competition checkers environment at MAKEFUN_ENV_URL.
 
 ## Run it
 
